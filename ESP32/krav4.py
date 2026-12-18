@@ -137,7 +137,7 @@ def laes_gps():
     except (ValueError, IndexError):
         pass
 
-PARKERING_SEK = 10
+PARKERING_SEK = 180
 GRAENSE = 0.25
 
 print("Hold cyklen stille under start")
