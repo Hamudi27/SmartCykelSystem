@@ -1,0 +1,6 @@
+SSID = "SmartSafe_Cykel"
+PASSWORD = "skriv-wifi-kode-her"
+SERVER_IP_ADDRESS = "thingsboard.cloud"
+ACCESS_TOKEN = "skriv-access-token-her"
+MQTT_USER = "esp32"
+MQTT_PASSWORD = "skriv-mqtt-kode-her"
