@@ -6,13 +6,14 @@ Koden i mappen ESP32 er hentet direkte fra vores ESP32'ere / Educaboard.
 
 | Fil | Hvad den gør |
 |---|---|
-| main.py | Måler batteriet, viser procent og resttid på displayet og sender det til ThingsBoard |
+| krav1_2_3.py | Viser hastighed, retning, længde- og breddegrad, batteri og temperatur på displayet og sender det til ThingsBoard |
 | krav4.py | Tyverialarm: når cyklen er parkeret og bliver flyttet, sendes alarm og GPS-position til ThingsBoard |
 | krav6.py | Bremselys: LED'en tænder via transistoren, når MPU6050 måler en opbremsning |
+| krav7.py | Måler batteriet og viser procent og resttid på displayet og ThingsBoard |
 | krav8.py | Grøn energi: drejeknappen styrer LED og opladning |
 | krav9.py | Tyverialarm med MPU6050, buzzer og ThingsBoard |
 | krav13.py | Sender rumtemperatur, drejeknap og chip-temperatur til Home Assistant med MQTT |
-| Krav15.py | Lyssensor, der tænder LED'en, når det bliver mørkt |
+| krav15.py | Lyssensor, der tænder LED'en, når det bliver mørkt |
 | krav16.py | Kodelås via ThingsBoard |
 | krav17.py | Kodelås med knapperne, viser koden på displayet og sender advarsler til ThingsBoard |
 
