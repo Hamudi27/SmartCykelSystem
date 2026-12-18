@@ -2,11 +2,13 @@
 
 1. semester, klasse 1.B – Hayder Alsharefi, Omar Badawey, Yacqub Warsame og Mohammad Al Basri.
 
-Koden i mappen ESP32 er hentet direkte fra vores ESP32 / Educaboard.
+Koden i mappen ESP32 er hentet direkte fra vores ESP32'ere / Educaboard.
 
 | Fil | Hvad den gør |
 |---|---|
 | main.py | Måler batteriet, viser procent og resttid på displayet og sender det til ThingsBoard |
+| krav4.py | Tyverialarm: når cyklen er parkeret og bliver flyttet, sendes alarm og GPS-position til ThingsBoard |
+| krav6.py | Bremselys: LED'en tænder via transistoren, når MPU6050 måler en opbremsning |
 | krav8.py | Grøn energi: drejeknappen styrer LED og opladning |
 | krav9.py | Tyverialarm med MPU6050, buzzer og ThingsBoard |
 | krav13.py | Sender rumtemperatur, drejeknap og chip-temperatur til Home Assistant med MQTT |
